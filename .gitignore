@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Build
+dist/
+build/
+
+# Env files
+.env
+.env.*
+*.env
+
+# Prisma
+prisma/dbml/
+
+# OS
+.DS_Store
+
+# Docker
+docker-data/
